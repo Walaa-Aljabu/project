@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(90deg, oklch(0.952 0.037 318.852), oklch(0.74 0.238 322.16));
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+   
+}
+.todo-app{
+    display: flex;
+    justify-content: center;
+    background:  oklch(92.601% 0.03799 319.05);
+    border: none;
+    box-shadow: 10px black;
+    border-radius: 5px;
+    border-radius: 22px;
+    padding:20px 20px ;
+    box-shadow: 0 8px 32px 0 oklch(0.60 0.18 320/12%);
+    width: 80%;
+    max-width:500px; 
+    
+    flex-direction: column;
+    gap: 30px;
+    backdrop-filter: blur(10px);
+}
+h1{
+  color: oklch(0.6 0.18 320);
+  text-align: center;
+}
+.input-era{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.input-era input{
+    width: 80%;
+    padding: 15px;
+    box-shadow: 0 10px 22px 0 oklch(0.60 0.18 320/12%);
+    border: none;
+    border-radius: 22px;
+    background: transparent;
+    border-bottom: 3px solid  oklch(0.6 0.18 320);
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+.input-era input:focus{
+    
+    transform: scale(1.04);
+}
+.input-era button{
+
+    background: transparent;
+    border: none;
+    border-radius: 50%;
+    color:  oklch(0.6 0.18 320);
+    font-size: 25px;
+    cursor: pointer;
+    padding: 5px;
+    transition: all 0.3s ease;
+}
+.input-era button:hover{
+    transform: scale(1.1);
+    background:  oklch(89.083% 0.06506 318.695);
+    box-shadow: 0 8px 32px 0 oklch(0.60 0.18 320/12%);
+
+}
+.task-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#taskList{
+    list-style: none;
+    width: 100%;
+}
+#taskList li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    position: relative;
+    background:  oklch(89.573% 0.06328 318.496);
+    border: none;
+    box-shadow: 10px black;
+    border-radius: 25px;
+    padding:8px 10px ;
+    transition: box-shadow 0.3s ease;
+}
+#taskList li:hover{
+      box-shadow: 0 8px 32px 0 oklch(0.60 0.18 320/12%);
+}
+#taskList li .checkbox{
+    min-width: 25px;
+    height: 25px;
+    border:3px solid  oklch(0.6 0.18 320);
+    background: transparent;
+    appearance: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+#taskList li .checkbox:checked{
+    background: transparent;
+    transform: scale(1.1);
+}
+#taskList li .checkbox:checked::before{
+    content: '\2713';
+    color:  oklch(0.6 0.18 320);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-size:15px ;
+    font-weight: 1000;
+  
+}
+#taskList li span{
+    flex: 1;
+    margin-left: 10px;
+    word-wrap: break-word;
+    font-size: 20px;
+    color: rgb(49, 49, 49)  ;
+    font-weight: 500;
+}
+#taskList li button{
+    background: transparent;
+    border: none;
+    border-radius: 50%;
+    color:  oklch(0.6 0.18 320);
+    font-size: 25px;
+    cursor: pointer;
+    padding: 5px;
+    transition: all 0.3s ease;
+}
+#taskList li button:hover{
+     transform: scale(1.2);
+     box-shadow: 0 8px 32px 0 oklch(0.60 0.18 320/12%);
+}
+.line-through{
+    text-decoration: 2px line-through black;
+    opacity: 0.7;
+}
+.edit-btn[disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
